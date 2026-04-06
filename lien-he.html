@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Liên hệ — Nước mắm Phan Thiết</title>
+    <meta
+      name="description"
+      content="Thông tin liên hệ, biểu mẫu gửi tin nhắn (minh họa) và bản đồ khu vực Phan Thiết."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <a class="skip-link" href="#noi-dung-chinh">Bỏ qua đến nội dung</a>
+
+      <header class="site-header" id="top">
+        <div class="container header-inner">
+          <a href="index.html" class="logo">
+            <img class="logo__mark" src="https://res.cloudinary.com/dny0fxtmi/image/upload/v1775466644/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-04-06_161056_ro8uqa.png" alt="Logo Nước mắm Phan Thiết" loading="lazy" />
+            <span class="logo__name">Nước mắm Phan Thiết</span>
+            <span class="logo__tag">Di sản vị biển</span>
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="menu-chinh"
+            aria-label="Mở menu"
+          >
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+          </button>
+          <nav class="site-nav" id="menu-chinh" aria-label="Menu chính">
+            <ul class="nav-list">
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+              <li><a href="dac-diem.html">Đặc điểm</a></li>
+              <li><a href="lich-su.html">Lịch sử</a></li>
+              <li><a href="quy-trinh.html">Quy trình</a></li>
+              <li><a href="mon-ngon.html">Món ngon</a></li>
+              <li class="has-sub">
+                <a href="san-pham/tin.html">Sản phẩm</a>
+                <ul class="submenu">
+                  <li><a href="san-pham/tam-tai.html">Tam Tài</a></li>
+                  <li><a href="san-pham/thanh-the.html">Thanh Thể</a></li>
+                  <li><a href="san-pham/ngoc-dinh.html">Ngọc Định</a></li>
+                  <li><a href="san-pham/hai-thang.html">Hải Thắng</a></li>
+                  <li><a href="san-pham/ba-hai.html">Bà hai-thang</a></li>
+                  <li><a href="san-pham/mui-ne.html">Mũi Né</a></li>
+                  <li><a href="san-pham/tin.html">Tĩn</a></li>
+                  <li><a href="san-pham/tu-tuyet.html">Tứ Tuyệt</a></li>
+                </ul>
+              </li>
+              <li><a href="lien-he.html" class="is-active">Liên hệ</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main id="noi-dung-chinh">
+        <section class="hero hero--compact" aria-labelledby="tieude-lh" style="--hero-image: url('https://res.cloudinary.com/dny0fxtmi/image/upload/v1775468842/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-04-06_164741_ibfdfk.png');">
+          <div class="hero__bg" aria-hidden="true"></div>
+          <div class="container">
+            <p class="hero__eyebrow">Kết nối</p>
+            <h1 id="tieude-lh" class="hero__title">Liên hệ</h1>
+            <p class="hero__lead">
+              Đặt câu hỏi về sản phẩm, hợp tác nội dung hoặc góp ý website — chúng tôi hoan nghênh
+              phản hồi.
+            </p>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="thong-tin-lien-he">
+          <div class="container contact-layout">
+            <div class="contact-card">
+              <p class="section__eyebrow">Biểu mẫu</p>
+              <h2 id="thong-tin-lien-he" class="section__title" style="font-size: var(--text-xl)">
+                Gửi tin nhắn
+              </h2>
+              <form class="contact-form" action="#" method="get">
+                <div class="form-group">
+                  <label for="ho-ten">Họ và tên</label>
+                  <input id="ho-ten" name="ho_ten" type="text" autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label for="chu-de">Chủ đề</label>
+                  <select id="chu-de" name="chu_de">
+                    <option value="">— Chọn —</option>
+                    <option value="san-pham">Hỏi về sản phẩm</option>
+                    <option value="noi-dung">Góp ý nội dung</option>
+                    <option value="khac">Khác</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="noi-dung">Nội dung</label>
+                  <textarea id="noi-dung" name="noi_dung" rows="5"></textarea>
+                </div>
+                <button type="button" class="btn btn--primary">Gửi</button>
+                <p class="form-note">
+                  Site tĩnh chưa có máy chủ xử lý form. Nút chỉ phục vụ giao diện; vui lòng liên hệ
+                  trực tiếp qua điện thoại hoặc email bên cạnh.
+                </p>
+              </form>
+            </div>
+            <aside class="contact-card" aria-labelledby="lien-he-truc-tiep">
+              <h2 id="lien-he-truc-tiep" class="section__title" style="font-size: var(--text-xl)">
+                Trực tiếp
+              </h2>
+              <div class="prose">
+                <p>
+                  <strong>Điện thoại</strong><br />
+                  <a href="tel:+842523812345">0947703139</a>
+                </p>
+                <p>
+                  <strong>Email</strong><br />
+                  <a href="mailto:info@nuocmamphanthiet.vn">info@nuocmamphanthiet.vn</a>
+                </p>
+                <p>
+                  <strong>Địa chỉ</strong><br />
+                  Phan Thiết, tỉnh Bình Thuận, Việt Nam
+                </p>
+              </div>
+              <div class="map-placeholder" role="img" aria-label="Vị trí bản đồ (placeholder)">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125338.13848482422!2d107.97191612203972!3d10.97719455391098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317427ffe32f77bd%3A0xa986dac7335f4992!2zQsOsbmggVGh14bqtbiwgTMOibSDEkOG7k25nLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1775461297267!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">
+              <img class="logo__mark" src="https://res.cloudinary.com/dny0fxtmi/image/upload/v1775466644/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-04-06_161056_ro8uqa.png" alt="Logo Nước mắm Phan Thiết" loading="lazy" />
+              <span class="logo__name">Nước mắm Phan Thiết</span>
+              <span class="logo__tag">Di sản vị biển</span>
+            </a>
+            <p>
+              Website giới thiệu nước mắm truyền thống vùng Phan Thiết — hương vị từ cá cơm và
+              nắng gió ven biển.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h3>Menu</h3>
+            <ul class="footer-links">
+              <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+              <li><a href="dac-diem.html">Đặc điểm</a></li>
+              <li><a href="lich-su.html">Lịch sử</a></li>
+              <li><a href="quy-trinh.html">Quy trình</a></li>
+              <li><a href="mon-ngon.html">Món ngon</a></li>
+              <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Liên hệ</h3>
+            <div class="footer-contact">
+              <p>
+                <strong>Điện thoại</strong><br />
+                <a href="tel:+842523812345"> 0947703139</a>
+              </p>
+              <p>
+                <strong>Email</strong><br />
+                <a href="mailto:info@nuocmamphanthiet.vn">info@nuocmamphanthiet.vn</a>
+              </p>
+              <p>
+                <strong>Địa chỉ</strong><br />
+                Phan Thiết, Bình Thuận, Việt Nam
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p>© <span id="nam-ban-quyen"></span> Nước mắm Phan Thiết. Lưu hành nội dung theo mục đích giáo dục / quảng bá.</p>
+        </div>
+      </footer>
+    </div>
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById("nam-ban-quyen").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
